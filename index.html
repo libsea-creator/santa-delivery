@@ -1,10 +1,95 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#153e35"><meta name="description" content="석봉도서실 크리스마스 행사. 분실물과 오배송 사건을 해결하세요!"><title>산타의 배송 사고 센터</title><link rel="stylesheet" href="style.css"></head>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#153e35"><meta name="description" content="석봉도서실 크리스마스 행사. 분실물과 오배송 사건을 해결하세요!"><title>산타의 배송 사고 센터</title>
+<style>
+:root{color-scheme:light;--green:#153e35;--deep:#102e28;--red:#a72d3c;--gold:#d6a75f;--paper:#fffbf2;--ink:#243831;--muted:#63736b;--line:#ded8c9}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#28584a 0,transparent 58%),var(--deep);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.5;min-height:100svh}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d9a73c;outline-offset:3px}button:disabled{cursor:default;opacity:.5}button[hidden]{display:none}.shell{max-width:650px;margin:auto;padding:0 20px 24px}header{display:flex;align-items:center;justify-content:space-between;color:#f9edda;padding:21px 0 17px;gap:10px}.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:15px}.brand small{display:block;font-size:12px;font-weight:400;color:#d6dccc;letter-spacing:.03em}.seal{display:grid;place-items:center;background:#a72d3c;border:1px solid #e2b46c;border-radius:50%;width:38px;height:38px;color:#ffe5a5;font-size:25px}.home-link{color:#f3e1bc;background:transparent;border:1px solid #718f7e;border-radius:30px;padding:8px 13px;font-size:14px}main:focus{outline:none}.hero{position:relative;overflow:hidden;border-radius:24px 24px 12px 12px;background:#a7293b;color:#fff8e8;padding:30px 24px 34px;isolation:isolate;border:1px solid #d4a461;box-shadow:0 10px 28px #091f1b4d}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #f9d79d44;border-radius:50%;width:290px;height:290px;right:-150px;top:-130px;z-index:-1}.hero:after{width:330px;height:330px;right:-170px;top:-150px}.tag{font-size:13px;font-weight:800;letter-spacing:.12em;color:#f9d99a;text-transform:uppercase}.hero h1{font-size:clamp(34px,8vw,49px);line-height:1.16;letter-spacing:-.065em;margin:13px 0 16px;font-weight:850}.hero p{margin:0;font-size:16px;max-width:340px;color:#f9e3d7}.hero .decor{position:absolute;right:22px;top:21px;font-size:34px;color:#fbe6b3}.paper{background:var(--paper);border-radius:16px;padding:23px;margin-top:14px;box-shadow:0 8px 24px #071e192b}.paper h2{font-size:23px;line-height:1.35;letter-spacing:-.035em;margin:0 0 7px}.paper p{margin:0 0 12px}.muted{color:var(--muted);font-size:14px}.mission{display:flex;align-items:center;gap:15px;width:100%;text-align:left;background:#fff;border:1px solid #dfdacc;border-radius:13px;padding:16px;margin-top:11px;color:var(--ink);min-height:90px}.mission:hover{border-color:#ba7653;background:#fff8ed}.emblem{background:#e8eee5;color:var(--green);width:53px;height:53px;border-radius:12px;display:grid;place-items:center;font-size:27px;flex:none}.mission:nth-of-type(2) .emblem{background:#f6e4df}.mission strong{font-size:19px;display:block}.mission small{color:var(--muted);font-size:14px;display:block;margin-top:4px}.mission .chev{margin-left:auto;font-size:23px;color:var(--red)}.ticket{background:#f0eadb;border:1px dashed #b4a889;border-radius:12px;padding:17px;margin:16px 0}.ticket .label{color:#746449;font-size:13px;font-weight:700}.ticket h2{margin:3px 0 9px;font-size:25px}.ticket p{margin:5px 0}.kicker{color:var(--red);font-size:13px;font-weight:800;letter-spacing:.04em;margin-bottom:10px}.options{display:grid;gap:9px;margin:15px 0}.option{color:var(--ink);border:1px solid #d9d7cb;background:#fff;text-align:left;border-radius:10px;padding:13px 15px;min-height:51px;display:flex;align-items:center;gap:10px}.option[aria-pressed=true]{border:2px solid var(--green);background:#e4efe7;padding:12px 14px;font-weight:700}.letter{font-size:13px;font-weight:800;border:1px solid #d4d8ce;color:#53685c;border-radius:50%;width:25px;height:25px;display:grid;place-items:center;flex:none}.action{display:block;width:100%;border:0;border-radius:11px;padding:15px;color:white;font-weight:800;background:var(--green);margin-top:12px;min-height:52px}.secondary{background:transparent;color:var(--green);border:1px solid #bdc6b8}.feedback{background:#fff0da;border:1px solid #d8b980;color:#6c421b;border-radius:10px;padding:12px;margin-top:13px;font-weight:650}.feedback:empty{display:none}.gift{border-top:1px solid var(--line);padding:14px 0 0;margin-top:14px}.gift label{font-weight:750;display:block;margin-bottom:8px}.gift select{width:100%;background:#fff;color:var(--ink);border:1px solid #bfc8bc;border-radius:9px;padding:13px 36px 13px 12px;font-size:16px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#57665a 50%),linear-gradient(135deg,#57665a 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-size:6px 6px;background-repeat:no-repeat}.gift select.wrong{border:2px solid var(--red)}.gift select.right{border:2px solid #237449}.success{text-align:center;padding:30px 23px}.stamp{display:grid;place-content:center;border:5px double #25734c;border-radius:50%;width:146px;height:146px;margin:7px auto 25px;color:#25734c;transform:rotate(-8deg);font-weight:850;line-height:1.2;font-size:22px}.stamp span{font-size:42px}.success h2{font-size:29px}.certificate{background:#e7eee1;border:1px solid #bdcfb8;padding:16px;border-radius:12px;margin:18px 0;font-weight:700}.certificate small{display:block;color:#536954;font-size:13px;margin-top:5px}.explanation{font-size:14px;color:var(--muted);overflow-wrap:anywhere}.note{margin-top:16px!important;font-size:13px;color:#68766b;text-align:center}footer{color:#b9ccbd;font-size:12px;text-align:center;margin-top:22px}footer span{margin:0 3px}footer a{display:inline-block;color:#e8d5ad;margin-left:10px;text-underline-offset:3px}.qr{text-align:center}.qr img{display:block;max-width:290px;width:100%;margin:18px auto}.qr a{color:var(--green);overflow-wrap:anywhere}.qr button{margin-top:15px}@media(max-width:380px){.shell{padding:0 12px 18px}.paper{padding:18px}.hero{padding:27px 18px}.hero .decor{font-size:24px}}@media print{body{background:white}.shell{max-width:600px}.home-link,footer,.no-print{display:none!important}.paper{box-shadow:none}.brand{color:#143e35}}
+
+</style></head>
 <body>
 <div class="shell">
 <header><div class="brand"><span class="seal" aria-hidden="true">✳</span><div>석봉도서실 <small>2026학년도 12월 행사</small></div></div><button class="home-link" id="homeLink" hidden>처음으로</button></header>
 <main id="app" tabindex="-1"></main>
 <footer>가평고등학교 석봉도서실 <span>·</span> 산타의 비밀 서고</footer>
 </div>
-<script src="questions.js"></script><script src="app.js"></script>
+
+<!-- 문제와 정답 -->
+<script>
+const lost = [
+["유리 구두 한 짝","궁전 계단","무도회가 끝나기 전, 자정이 가까워지자 급히 떠난 손님의 물건입니다.","신데렐라",["백설공주","인어공주","라푼젤"],"『신데렐라』"],
+["회중시계","토끼굴 근처","늘 시간이 늦었다며 서두르고, 앨리스가 뒤따라간 인물입니다.","흰 토끼",["체셔 고양이","모자 장수","어린 왕자"],"『이상한 나라의 앨리스』"],
+["붉은 두건","숲속 오솔길","할머니를 만나러 가는 길에 늑대와 마주친 아이입니다.","빨간 모자",["백설공주","그레텔","피터 팬"],"『빨간 모자』"],
+["성냥 묶음","추운 겨울 거리","성냥을 하나씩 켜며 따뜻한 환상을 보았던 아이입니다.","성냥팔이 소녀",["신데렐라","도로시","빨간 모자"],"『성냥팔이 소녀』"],
+["황금 입장권","초콜릿 포장지","가난한 가족과 살다가 윌리 웡카의 공장에 초대받은 소년입니다.","찰리 버킷",["피터 팬","해리 포터","올리버 트위스트"],"『찰리와 초콜릿 공장』"],
+["둥근 안경","마법학교","이마에 번개 모양 흉터가 있는 학생입니다.","해리 포터",["론 위즐리","피터 팬","퍼시 잭슨"],"『해리 포터』"],
+["작은 단검","네버랜드","웬디와 함께 모험을 하고 어른이 되기를 거부하는 인물입니다.","피터 팬",["잭","후크 선장","찰리 버킷"],"『피터 팬』"],
+["유리 덮개","소행성 B612","자신의 별에 남겨둔 장미를 소중하게 생각하는 여행자입니다.","어린 왕자",["앨리스","걸리버","로빈슨 크루소"],"『어린 왕자』"],
+["밀짚모자","바다 위의 해적선","해적왕을 꿈꾸며 동료들과 모험하는 선장입니다.","몽키 D. 루피",["상디","조로","후크 선장"],"『원피스』"],
+["바이올린","런던 베이커가 221B","왓슨 박사와 여러 사건을 해결한 탐정입니다.","셜록 홈즈",["에르퀼 푸아로","돈키호테","로빈슨 크루소"],"『셜록 홈즈』 시리즈"],
+["낡은 창","스페인의 들판","풍차를 거인으로 착각하여 달려든 기사입니다.","돈키호테",["산초 판사","홍길동","걸리버"],"『돈키호테』"],
+["머리 리본","초록 지붕 집 근처","빨간 머리와 풍부한 상상력이 특징인 소녀입니다.","앤 셜리",["조 마치","앨리스","도로시"],"『빨간 머리 앤』"],
+["회계 장부","크리스마스이브의 사무실","인색한 성격이었지만 크리스마스의 유령들을 만난 뒤 달라집니다.","스크루지",["찰리 버킷","셜록 홈즈","허생"],"『크리스마스 캐럴』"],
+["박씨","제비가 찾아온 집","다친 제비를 치료해 주고 박씨를 선물받은 동생입니다.","흥부",["놀부","심청","홍길동"],"『흥부전』"],
+["여의봉","천궁","크기를 자유롭게 바꿀 수 있는 무기를 사용하며 삼장법사와 여행합니다.","손오공",["저팔계","사오정","홍길동"],"『서유기』"]
+];
+const delivery = [
+[["새 유리 구두","신데렐라"],["충전식 손난로","성냥팔이 소녀"],["초콜릿 선물 상자","찰리 버킷"]],
+[["장미 보호용 온실","어린 왕자"],["지각 방지 알람시계","흰 토끼"],["마법 지팡이 보관함","해리 포터"]],
+[["새 빨간 두건","빨간 모자"],["거짓말 탐지기","피노키오"],["늑대의 입김에도 버티는 벽돌","아기 돼지 삼형제"]],
+[["사건 조사용 돋보기","셜록 홈즈"],["크리스마스 기부 안내서","스크루지"],["네버랜드 지도","피터 팬"]],
+[["박씨 재배 키트","흥부"],["토끼의 간 모형","용왕(별주부전)"],["금도끼·은도끼 모형","정직한 나무꾼"]],
+[["해적 선장용 밀짚모자","몽키 D. 루피"],["여의봉 보관함","손오공"],["풍차와 거인 구별 안내서","돈키호테"]],
+[["빨간 머리용 헤어핀","앤 셜리"],["독사과 감별 키트","백설공주"],["물레 바늘 안전 덮개","잠자는 숲속의 공주"]],
+[["무인도 생존 키트","로빈슨 크루소"],["소인국 여행용 확대경","걸리버"],["바닷속에서도 쓸 수 있는 필담 노트","인어공주"]],
+[["마법 램프 청소 키트","알라딘"],["하늘까지 자라는 콩 재배 키트","잭(잭과 콩나무)"],["토끼굴 여행 가이드","앨리스"]],
+[["제수용 과일 거래 장부","허생"],["활빈당 활동 일지","홍길동"],["춘향에게 보내는 편지지","이몽룡"]],
+[["호두까기 인형 보관 상자","클라라"],["혼자 집에 있을 때 쓰는 방범 경보기","케빈"],["크리스마스 마음 넓히기 안내서","그린치"]],
+[["절대반지 운반용 목걸이","프로도"],["배달용 마법 빗자루","키키"],["도토리 모음집","토토로"]],
+[["녹 방지 윤활유","양철 나무꾼"],["두뇌 훈련 퍼즐","허수아비(오즈의 마법사)"],["용기 충전 카드","겁쟁이 사자"]],
+[["메밀꽃 압화 책갈피","허 생원"],["노란 동백꽃 화분","점순이(동백꽃)"],["소나기 피할 때 쓸 우산","소년(소나기)"]],
+[["호그와트 입학 준비물","해리 포터"],["나니아로 이어지는 마법 옷장","루시"],["마법의 요술 램프","알라딘"]]
+];
+if(typeof module!=="undefined") module.exports={lost,delivery};
+
+</script>
+<!-- 안내 문구와 진행 규칙 -->
+<script>
+const app=document.querySelector('#app'),homeLink=document.querySelector('#homeLink');
+const shuffle=(a)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const seen={lost:[],delivery:[]};let current=null,mode=null,selected=null,picks=[],attempts=0;
+// 진행 기록은 현재 브라우저 탭에만 저장합니다.
+const completion={lost:false,delivery:false};
+try {const saved=JSON.parse(sessionStorage.getItem('santa-quiz-v2')||'{}');completion.lost=saved.lost===true;completion.delivery=saved.delivery===true;} catch(e){}
+function saveProgress(){try {sessionStorage.setItem('santa-quiz-v2',JSON.stringify(completion))}catch(e){}}
+function allDone(){return completion.lost&&completion.delivery}
+function progressText(){return '분실물 센터 '+(completion.lost?'✓ 완료':'미완료')+' · 오배송 '+(completion.delivery?'✓ 완료':'미완료')}
+function navigate(markup){app.innerHTML=markup;app.focus({preventScroll:true});window.scrollTo(0,0)}
+function home(){mode=null;homeLink.hidden=true;if(allDone()){showFinal();return;}navigate(`<section class="hero"><span class="tag">산타의 비밀 서고</span><span class="decor" aria-hidden="true">✳ ❄</span><h1>산타의<br>배송 사고 센터</h1><p>비상! 분실물과 오배송이 발견됐어요.<br>산타를 도와 두 가지 사건을 모두 해결해 주세요.</p></section><section class="paper"><h2>어떤 사건을 해결할까요?</h2><p class="muted">두 미션을 각각 한 번 성공하면 최종 참여 인증을 받을 수 있어요.</p><div class="ticket" role="status"><b>진행 상황: ${Number(completion.lost)+Number(completion.delivery)} / 2 완료</b><p>${progressText()}</p></div><button class="mission" data-mode="lost" ${completion.lost?"disabled":""}><span class="emblem" aria-hidden="true">🔎</span><span><strong>산타의 분실물 센터</strong><small>${completion.lost?"✓ 미션 완료":"단서를 보고 물건의 주인 맞히기"}</small></span></button><button class="mission" data-mode="delivery" ${completion.delivery?"disabled":""}><span class="emblem" aria-hidden="true">🎁</span><span><strong>산타의 오배송</strong><small>${completion.delivery?"✓ 미션 완료":"선물 세 개를 올바른 주인에게 연결하기"}</small></span></button><p class="note">로그인이나 개인정보 입력 없이 바로 참여할 수 있습니다.</p></section>`);app.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>start(b.dataset.mode))}
+function start(m){if(completion[m]){home();return;}mode=m;homeLink.hidden=false;const bank=m==='lost'?lost:delivery;if(seen[m].length===bank.length)seen[m]=[];const available=bank.map((_,i)=>i).filter(i=>!seen[m].includes(i));const index=shuffle(available)[0];seen[m].push(index);selected=null;picks=[];attempts=0;current={index,data:bank[index]};if(m==='lost'){current.options=shuffle([current.data[3],...current.data[4]]);renderLost()}else{current.gifts=shuffle(current.data);current.people=shuffle(current.data.map(x=>x[1]));picks=['','',''];renderDelivery()}}
+function caseNo(){return (mode==='lost'?'L':'D')+'-'+String(current.index+1).padStart(2,'0')}
+function renderLost(){const [item,place,clue]=current.data;navigate(`<section class="paper"><div class="kicker">분실물 센터 · 사건 ${caseNo()}</div><h2>이 물건의 주인은 누구일까요?</h2><div class="ticket"><div class="label">분실물</div><h2>${esc(item)}</h2><p><b>발견 장소:</b> ${esc(place)}</p><p><b>단서:</b> ${esc(clue)}</p></div><div class="options" role="group" aria-label="정답 선택">${current.options.map((x,i)=>`<button class="option" data-i="${i}" aria-pressed="false"><span class="letter">${'ABCD'[i]}</span>${esc(x)}</button>`).join('')}</div><button class="action" id="check" disabled>정답 확인</button><div class="feedback" id="feedback" role="status"></div><button class="action secondary" id="new">다른 문제 풀기</button></section>`);app.querySelectorAll('.option').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.i);app.querySelectorAll('.option').forEach(z=>z.setAttribute('aria-pressed',String(z===b)));document.querySelector('#check').disabled=false;document.querySelector('#feedback').textContent=''});document.querySelector('#check').onclick=()=>{if(selected===null)return;attempts++;if(current.options[selected]===current.data[3])success();else document.querySelector('#feedback').textContent='아직 주인을 찾지 못했어요. 단서를 다시 읽고 도전해 보세요!'};document.querySelector('#new').onclick=()=>start(mode)}
+function renderDelivery(){navigate(`<section class="paper"><div class="kicker">산타의 오배송 · 사건 ${caseNo()}</div><h2>선물을 올바르게 배달하세요!</h2><p class="muted">작품 속 인물에게 어울리는 가상의 선물이에요. 각 선물의 주인을 한 명씩 선택하세요.</p>${current.gifts.map((g,i)=>`<div class="gift"><label for="gift${i}">🎁 ${esc(g[0])}</label><select id="gift${i}" data-i="${i}"><option value="">받을 사람 선택</option>${current.people.map((p,j)=>`<option value="${j}">${esc(p)}</option>`).join('')}</select></div>`).join('')}<button class="action" id="check" disabled>배송 완료하기</button><div class="feedback" id="feedback" role="status"></div><button class="action secondary" id="new">다른 문제 풀기</button></section>`);app.querySelectorAll('select').forEach(s=>s.onchange=()=>{picks[Number(s.dataset.i)]=s.value;app.querySelectorAll('select').forEach(t=>t.classList.remove('wrong','right'));document.querySelector('#feedback').textContent='';document.querySelector('#check').disabled=!picks.every(v=>v!=='')});document.querySelector('#check').onclick=()=>{attempts++;let correct=0;current.gifts.forEach((g,i)=>{const ok=current.people[Number(picks[i])]===g[1];if(ok)correct++;document.querySelector('#gift'+i).className=ok?'right':'wrong'});if(correct===3)success();else document.querySelector('#feedback').textContent=correct+' / 3개 배송 성공! 잘못 배달된 선물을 다시 선택해 주세요.'};document.querySelector('#new').onclick=()=>start(mode)}
+function success(){
+  const done=mode;
+  if(done!=='lost'&&done!=='delivery')return;
+  if(completion[done])return;
+  completion[done]=true;
+  saveProgress();
+  if(allDone()){showFinal();return;}
+  homeLink.hidden=true;
+  const remaining=done==='lost'?'delivery':'lost';
+  const name=done==='lost'?'분실물 센터':'오배송';
+  const nextName=remaining==='lost'?'분실물 센터':'오배송';
+  navigate(`<section class="paper success"><h2>🎉 ${name} 성공!</h2><p>첫 번째 미션을 완료했어요.</p><div class="ticket"><b>진행 상황: 1 / 2 완료</b><p>${progressText()}</p></div><p>나머지 미션까지 성공하면 최종 참여 인증을 받을 수 있어요.</p><button class="action" id="nextMission">${nextName} 도전하기</button><button class="action secondary" id="home">처음으로 돌아가기</button></section>`);
+  document.querySelector('#nextMission').onclick=()=>start(remaining);
+  document.querySelector('#home').onclick=home;
+}
+function showFinal(){
+  if(!allDone())return;
+  mode=null;homeLink.hidden=true;
+  navigate(`<section class="paper success"><div class="stamp" aria-hidden="true"><span>✓</span>해결 완료</div><h2>모든 사건 해결 완료!</h2><p>산타의 배송을 도와줘서 고마워요.</p><div class="ticket"><b>미션 2 / 2 완료</b><p>✓ 산타의 분실물 센터</p><p>✓ 산타의 오배송</p></div><div class="certificate">최종 참여 인증 완료!<small>도서부원에게 이 화면을 보여주세요.</small></div><p class="note">배송 사고 센터 참여 인증용 화면입니다.</p><button class="action secondary" id="reset">새로 시작하기</button></section>`);
+  document.querySelector('#reset').onclick=()=>{if(window.confirm('두 미션의 완료 기록을 지우고 처음부터 시작할까요?')){completion.lost=false;completion.delivery=false;seen.lost=[];seen.delivery=[];saveProgress();home();}};
+}
+homeLink.onclick=home;home();
+
+</script>
 </body></html>
